@@ -20,6 +20,7 @@ repository, and use them.
 | 7 |          [Saeid-Soodi](https://github.com/Saeid-Soodi#README)          |                           TypeJs, ProfilePic, TopLanguages, MostLanguages                           |     [Preview](https://GitHub.com/4xmen/README.BOX/blob/main/README's/Saeid-Soodi/Preview.md)      |
 | 8 |           [itsnooshin](https://github.com/itsnooshin#README)           |                      AnimationEmoji, CuteHero, AboutMe, MostLanguagesWithIcon                       |      [Preview](https://GitHub.com/4xmen/README.BOX/blob/main/README's/itsnooshin/Preview.md)      |
 | 9 |           [Nour Mostafa](https://github.com/Nour-MK)           |                      Arduino GIF                       |      [Preview](https://GitHub.com/4xmen/README.BOX/blob/main/README's/Nour-MK/Preview.md)      |
+| 10 |        [Bruno Tanabe](https://github.com/BrunoTanabe#README)        |        SVG Banner, Shipped Cards, Commit City, Commit Rhythm, Most Languages, Medium Posts        |      [Preview](https://GitHub.com/4xmen/README.BOX/blob/main/README's/BrunoTanabe/Preview.md)      |
 
 ## Top README Generators & Tools
 
